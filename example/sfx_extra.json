@@ -1,0 +1,138 @@
+[
+ {
+  "t": 0.0,
+  "name": "cine/boom_02",
+  "vol": 0.75,
+  "why": "hit on frame 0"
+ },
+ {
+  "t": 1.296,
+  "name": "amb/wind",
+  "vol": 0.3,
+  "why": "wind on the one empty road",
+  "dur": 1.0,
+  "fade": 0.3
+ },
+ {
+  "t": 2.903,
+  "name": "crowd/teens_cheer",
+  "vol": 0.4,
+  "why": "the full town cheers",
+  "dur": 1.4,
+  "fade": 0.3
+ },
+ {
+  "t": 2.953,
+  "name": "ui/pop_champagne",
+  "vol": 0.4,
+  "why": "confetti pop"
+ },
+ {
+  "t": 4.573,
+  "name": "cine/boom_far_01",
+  "vol": 0.45,
+  "why": "the rollercoaster"
+ },
+ {
+  "t": 5.362,
+  "name": "element/splash_small_1",
+  "vol": 0.4,
+  "why": "rooftop pool"
+ },
+ {
+  "t": 7.235,
+  "name": "impact/wood_thud_01",
+  "vol": 0.5,
+  "why": "the house lands"
+ },
+ {
+  "t": 7.285,
+  "name": "magic/glass_ting",
+  "vol": 0.3,
+  "why": "sparkle"
+ },
+ {
+  "t": 8.609,
+  "name": "ui/blop",
+  "vol": 0.5,
+  "why": "your name pops onto the plate"
+ },
+ {
+  "t": 10.104,
+  "name": "ui/click_pen_01",
+  "vol": 0.5,
+  "why": "the light switches on"
+ },
+ {
+  "t": 10.888,
+  "name": "magic/chimes_wind",
+  "vol": 0.3,
+  "why": "every window glows",
+  "dur": 1.2,
+  "fade": 0.3
+ },
+ {
+  "t": 12.637,
+  "name": "foley/cloth_rub",
+  "vol": 0.3,
+  "why": "the road rolls out",
+  "dur": 0.8,
+  "fade": 0.3
+ },
+ {
+  "t": 18.374,
+  "name": "impact/wood_thud_02",
+  "vol": 0.45,
+  "why": "the skate park lands"
+ },
+ {
+  "t": 19.135,
+  "name": "cine/gong_soft",
+  "vol": 0.4,
+  "why": "the castle rises"
+ },
+ {
+  "t": 19.797,
+  "name": "impact/metal_drop",
+  "vol": 0.45,
+  "why": "the gym slams down"
+ },
+ {
+  "t": 20.82,
+  "name": "crowd/kids_shout",
+  "vol": 0.35,
+  "why": "everyone shouts HUSS",
+  "dur": 0.8,
+  "fade": 0.3
+ },
+ {
+  "t": 21.865,
+  "name": "element/splash_big_1",
+  "vol": 0.45,
+  "why": "the beach"
+ },
+ {
+  "t": 22.065,
+  "name": "crowd/applause",
+  "vol": 0.35,
+  "why": "a thousand citizens",
+  "dur": 1.0,
+  "fade": 0.3
+ },
+ {
+  "t": 24.373,
+  "name": "crowd/teens_cheer",
+  "vol": 0.43,
+  "why": "the stadium roars",
+  "dur": 1.2,
+  "fade": 0.3
+ },
+ {
+  "t": 29.401,
+  "name": "animal/blackbird",
+  "vol": 0.3,
+  "why": "the tree answers with a bird",
+  "dur": 0.8,
+  "fade": 0.3
+ }
+]

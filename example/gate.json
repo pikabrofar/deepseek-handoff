@@ -1,0 +1,14 @@
+{
+ "dir": "214t_town3",
+ "pass": true,
+ "fails": [],
+ "warns": [],
+ "score": 86,
+ "fix": [],
+ "wps": 4.29,
+ "dur_s": 31.4,
+ "luma": 124.2,
+ "sat": 44.8,
+ "first_cut_s": 0.5,
+ "manual": "look at sheet.png row 1: M1 impossible thing >=50% of frame, M2 title=frame 0, M3 a story"
+}

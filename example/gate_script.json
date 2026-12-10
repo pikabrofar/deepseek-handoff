@@ -1,0 +1,14 @@
+{
+ "dir": "214t_town3",
+ "words": 134,
+ "est_s": 29.8,
+ "line1_words": 6,
+ "loop_overlap": 0.25,
+ "script_jac": 0.07,
+ "twin": "151_town",
+ "pass": true,
+ "fails": [],
+ "warns": [
+  "weak callback: last 2 lines share 25% of line-1 words (want a re-read of line 1)"
+ ]
+}
